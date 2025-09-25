@@ -1,0 +1,17 @@
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.vbproj.AssemblyReference.cache
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.Form1.resources
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.form2.resources
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.Form3.resources
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.Form4.resources
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.Form5.resources
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.Resources.resources
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.vbproj.GenerateResource.cache
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.GeneratedMSBuildEditorConfig.editorconfig
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.AssemblyInfoInputs.cache
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.AssemblyInfo.vb
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.vbproj.CoreCompileInputs.cache
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.sourcelink.json
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.dangnhap.resources
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.hoadon.resources
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.timthongtinkhachhang.resources
+D:\quanlykhachang_vbnet\quanlykhachhang\quanlykhachhang\obj\Debug\net9.0-windows\quanlykhachhang.ttkh.resources
